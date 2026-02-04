@@ -5,7 +5,7 @@ import { ScrollTrigger } from 'gsap/all'
 import AnimatedTitle from './AnimatedTitle';
 
 gsap.registerPlugin(ScrollTrigger);
-export const About = () => {
+const About = () => {
 
     useGSAP(()=>{
         const clipAnimation=gsap.timeline({
@@ -55,3 +55,5 @@ export const About = () => {
     </div>
   )
 }
+
+export default About;
